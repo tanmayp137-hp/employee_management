@@ -83,13 +83,7 @@ WSGI_APPLICATION = 'employee_project.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': 'employee_db',
-        'USER': 'root',         
-        'PASSWORD': 'Tanny1007@',  
-        'HOST': 'localhost',
-        'PORT': '3306',
-    
-        
+        'NAME': BASE_DIR / 'employee_db',
     }
 }
 
